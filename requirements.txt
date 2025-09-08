@@ -1,1 +1,7 @@
 requests
+pandas
+yfinance
+pytz
+feedparser
+numpy
+python-dateutil
